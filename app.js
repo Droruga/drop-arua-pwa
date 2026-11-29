@@ -585,7 +585,15 @@ async function loadRestaurantMenu(){
     $("#restaurant-category-nav").innerHTML=restaurant.categories.map((category,index)=>'<button type="button" class="restaurant-category-chip'+(index===0?' is-active':'')+'" data-restaurant-category="'+escapeHTML(category.id)+'">'+escapeHTML(category.name)+'</button>').join("");
     renderRestaurantMenu();
     renderRestaurantCart();
+    renderFoodDiscoveryHome();
   }catch(error){list.innerHTML='<div class="catalog-error"><strong>Calabash menu could not load.</strong><p>Please check your connection and try again.</p><button class="pill-button" id="restaurant-retry" type="button">Try again</button></div>';$("#restaurant-retry")?.addEventListener("click",loadRestaurantMenu);}
+}
+function renderFoodDiscoveryHome(){
+  const restaurant=getRestaurant(),list=$("#food-picks-list");if(!restaurant||!list)return;
+  const picks=[["CAL-PZ01","i-pizza"],["CAL-P03","i-burger"],["CAL-R01","i-rolex"],["CAL-C01","i-chicken"],["CAL-P01","i-burger"]];
+  list.innerHTML=picks.map(([id,icon])=>{const product=restaurantProduct(id);if(!product)return "";return '<article class="food-pick-row" data-home-food-product="'+escapeHTML(id)+'"><span class="food-pick-art"><svg class="icon"><use href="#'+icon+'"/></svg></span><span class="food-pick-copy"><strong>'+escapeHTML(product.name)+'</strong><small>'+escapeHTML(restaurant.name)+'</small><b>'+restaurantMoney(product.price)+'</b></span><button type="button" class="food-pick-add" data-home-food-add="'+escapeHTML(id)+'" aria-label="Add '+escapeHTML(product.name)+'"><svg class="icon"><use href="#i-plus"/></svg></button></article>';}).join("");
+  $("#restaurant-partner-list").innerHTML='<button class="restaurant-partner-card" id="open-calabash" type="button"><span class="restaurant-card-art"><svg class="icon"><use href="#i-utensils"/></svg><span class="restaurant-card-stamp">RESTAURANT</span></span><span class="restaurant-card-copy"><strong>'+escapeHTML(restaurant.name)+'</strong><small><svg class="icon"><use href="#i-pin"/></svg> '+escapeHTML(restaurant.location)+'</small><span>Breakfast · Pizza · Grill · Drinks</span><b>Explore menu <svg class="icon"><use href="#i-arrow-right"/></svg></b></span><svg class="restaurant-card-chevron icon"><use href="#i-chevron-right"/></svg></button>';
+  $("#open-calabash")?.addEventListener("click",openRestaurant);
 }
 function restaurantProductCard(product){
   const options=RESTAURANT_OPTIONS[product.id]||[];
@@ -651,6 +659,8 @@ function setupRestaurantEvents(){
   $("#restaurant-checkout-back").addEventListener("click",()=>showRestaurantScreen("cart"));
   $("#restaurant-checkout-form").addEventListener("submit",submitRestaurantOrder);
   $("#restaurant-search").addEventListener("input",event=>renderRestaurantMenu(event.target.value));
+  $("#food-picks-see-menu")?.addEventListener("click",openRestaurant);
+  $("#food-shortcuts-title")?.closest(".food-shortcuts")?.addEventListener("click",event=>{const b=event.target.closest("[data-food-category]");if(!b)return;openRestaurant();window.setTimeout(()=>$("#restaurant-"+b.dataset.foodCategory)?.scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"}),100);});
   $("#restaurant-category-nav").addEventListener("click",event=>{
     const chip=event.target.closest("[data-restaurant-category]");if(!chip)return;
     $("#restaurant-category-nav .restaurant-category-chip").forEach(item=>item.classList.toggle("is-active",item===chip));
@@ -817,6 +827,8 @@ function init() {
   document.addEventListener("click", event => {
     const clearSearch = event.target.closest("[data-clear-catalog-search]");
     if (clearSearch) { $("#catalog-search-input").value = ""; renderCatalogSearch(""); $("#catalog-search-input").focus(); return; }
+    const quickAdd = event.target.closest("[data-home-food-add]");
+    if(quickAdd){addRestaurantProduct(quickAdd.dataset.homeFoodAdd,quickAdd.closest("[data-home-food-product]"));return;}
     const addButton = event.target.closest("[data-add-product]");
     if (addButton) {
       addCatalogProduct(addButton.dataset.addProduct);
@@ -886,6 +898,7 @@ function init() {
   renderCart();
   renderOrders();
   setupProductCatalog();
+  loadRestaurantMenu();
   setupInstallPrompt();
 
 
