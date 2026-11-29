@@ -2325,7 +2325,7 @@ button,input,textarea,select{font-family:inherit}
 .restaurant-partner-card{padding:16px;border-radius:var(--radius-card)}
 .restaurant-card-art{border-radius:var(--radius-card)}
 .restaurant-product{padding:20px 8px;border-bottom:1px solid var(--border-light)}
-.restaurant-product-copy h3{font-size:16px;font-weight:600}
+.restaurant-product-copy h3{font-size:18px;font-weight:600}
 .restaurant-product-copy p{font-size:14px;color:var(--text-muted)}
 .restaurant-product-copy>strong{font-size:16px;color:var(--brand-red)}
 .restaurant-add-button{min-height:38px}
@@ -2346,5 +2346,5 @@ button,input,textarea,select{font-family:inherit}
 .promo-card p{margin:8px 0 0;font-size:13px;color:rgba(255,255,255,.85)}
 .promo-art{display:grid;place-items:center;flex:0 0 74px;width:74px;height:74px;border-radius:50%;background:rgba(255,255,255,.16)}
 .promo-art svg{width:78px;height:78px}
-@media(max-width:430px){.category-card{min-height:160px;padding:18px}.promo-card{flex-basis:85%;padding:20px}.promo-art{flex-basis:62px;width:62px;height:62px}.promo-art svg{width:68px;height:68px}.catalog-product{padding:20px 16px}.catalog-cart-bar{right:24px;left:24px}}
+@media(max-width:430px){.category-card{min-height:160px;padding:24px}.promo-card{flex-basis:85%;padding:20px}.promo-art{flex-basis:62px;width:62px;height:62px}.promo-art svg{width:68px;height:68px}.catalog-product{padding:20px 16px}.catalog-cart-bar{right:24px;left:24px}}
 @media(prefers-reduced-motion:reduce){.catalog-add-button,.restaurant-add-button{transition:none}}
