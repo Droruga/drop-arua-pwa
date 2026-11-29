@@ -12,7 +12,7 @@
   <link rel="manifest" href="/manifest.json">
   <link rel="icon" href="/icons/drop-icon.svg" type="image/svg+xml">
   
-  <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon-180.png">
+  <link rel="apple-touch-icon" href="/icons/drop-icon.svg">
   <link rel="stylesheet" href="/styles.css">
   <title>Drop — Mbarara Shopping & Delivery</title>
 </head>
@@ -161,6 +161,13 @@
 <p>Browse what you need. Add to your cart. We’ll confirm the final price and delivery on WhatsApp.</p>
 <div class="catalog-search-wrap"><label class="catalog-search" for="catalog-search-input"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="catalog-search-input" type="search" placeholder="Search products, restaurants, and more..." autocomplete="off"></label><div class="catalog-search-results" id="catalog-search-results" hidden></div></div>
 </section>
+<section class="promo-section" aria-label="Drop highlights">
+  <div class="promo-track">
+    <article class="promo-card promo-card--market"><div class="promo-copy"><span class="promo-eyebrow">FRESH PICKS</span><h2>Fresh from the market.<br>Delivered today.</h2><p>Groceries and produce</p></div><span class="promo-art" aria-hidden="true"><svg viewBox="0 0 96 96"><path d="M20 43h56l-6 40H26l-6-40Z" fill="#fff" opacity=".95"/><path d="M32 44c-2-18 5-26 16-29 11 7 15 16 14 29" fill="#86c88c"/><path d="M47 43c-10-17-4-28 4-34 9 12 8 24-4 34Z" fill="#3f9d61"/><path d="M34 47c-7-12-17-12-22-7 3 12 11 16 22 7ZM61 46c7-13 18-12 23-6-4 12-12 15-23 6Z" fill="#b5df8e"/></svg></span></article>
+    <article class="promo-card promo-card--calabash"><div class="promo-copy"><span class="promo-eyebrow">LOCAL FAVOURITES</span><h2>Craving something?<br>Order from Calabash.</h2><p>Pizza, burgers, and more</p></div><span class="promo-art" aria-hidden="true"><svg viewBox="0 0 96 96"><path d="M13 55a35 35 0 0 1 70 0H13Z" fill="#f5b64d"/><path d="M18 54a30 30 0 0 1 60 0H18Z" fill="#e86f42"/><path d="M22 55h52" stroke="#fff3d6" stroke-width="7" stroke-linecap="round"/><path d="M28 44c8-8 13 7 21 0s13 7 20 0" stroke="#69a95c" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M23 62h50" stroke="#f4d28c" stroke-width="8" stroke-linecap="round"/></svg></span></article>
+    <article class="promo-card promo-card--health"><div class="promo-copy"><span class="promo-eyebrow">EVERYDAY CARE</span><h2>Pharmacy on<br>the way.</h2><p>Health essentials delivered</p></div><span class="promo-art" aria-hidden="true"><svg viewBox="0 0 96 96"><rect x="23" y="17" width="50" height="66" rx="13" fill="#fff"/><path d="M48 30v40M28 50h40" stroke="#d85d72" stroke-width="12" stroke-linecap="round"/></svg></span></article>
+  </div>
+</section>
 <section class="category-section" aria-labelledby="category-heading"><div class="section-head"><div><p class="section-kicker">SHOP BY CATEGORY</p><h2 class="section-title" id="category-heading">What are you looking for?</h2></div></div>
 <div class="category-grid" id="category-grid">
 <button class="category-card category-card--groceries" type="button" data-category="groceries"><span class="category-icon"><svg class="icon"><use href="#i-basket"/></svg></span><span class="category-name">Groceries</span><span class="category-meta">Fresh & everyday food</span><svg class="category-arrow icon"><use href="#i-chevron-right"/></svg></button>
@@ -262,7 +269,7 @@
       </section>
       <section class="view view-cart" id="cart-view" hidden>
         <div class="page-head"><button class="page-back" id="cart-back" type="button"><svg class="icon"><use href="#i-arrow-left"/></svg><span>Back to browsing</span></button><h1 class="page-title">Your <em>Cart.</em></h1><p class="page-sub">Your selected items will appear here.</p></div>
-        <div class="empty-state cart-empty" id="cart-empty"><div class="cart-empty-icon"><svg class="icon"><use href="#i-cart"/></svg></div><h2 class="empty-title">Your cart is waiting</h2><p class="empty-text">Explore the catalogue and add the things you need.</p><button class="primary-button primary-button--inline" id="cart-browse" type="button"><span>Browse categories</span><svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
+        <div class="empty-state cart-empty" id="cart-empty"><div class="cart-empty-icon"><svg class="icon"><use href="#i-bag"/></svg></div><h2 class="empty-title">Your cart is empty.</h2><p class="empty-text">Looks like you haven’t added anything yet. Let’s fix that.</p><button class="primary-button primary-button--inline" id="cart-browse" type="button"><span>Start shopping</span><svg class="icon"><use href="#i-arrow-right"/></svg></button></div>
         <div id="cart-items" hidden></div>
       </section>
       <section class="view view-checkout" id="checkout-view" hidden>
