@@ -130,10 +130,13 @@ function catalogProductRow(product) {
   const unavailable = product.availability === "out_of_stock";
   const safeId = escapeHTML(product.id);
   const note = product.price_note || product.notes || "";
+  const rowPrice = product.price_min === product.price_max
+    ? catalogMoney(product.price_min)
+    : "UGX " + Number(product.price_min).toLocaleString("en-UG") + " – " + Number(product.price_max).toLocaleString("en-UG");
   return '<article class="catalog-product" data-product-id="' + safeId + '">' +
     '<div class="catalog-product-main"><h3>' + escapeHTML(product.name) + '</h3>' +
     '<p class="catalog-product-unit">' + escapeHTML(product.unit) + '</p>' +
-    '<p class="catalog-product-price">' + catalogPrice(product) + '</p>' +
+    '<p class="catalog-product-price">' + rowPrice + '</p>' +
     (note ? '<p class="catalog-product-note">' + escapeHTML(note) + '</p>' : '') +
     '<span class="catalog-availability availability-' + product.availability + '">' + availabilityLabel(product.availability) + '</span>' +
     (product.age_restricted ? '<span class="catalog-product-flag">18+</span>' : '') +
