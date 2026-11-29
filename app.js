@@ -193,7 +193,7 @@ function renderCatalogSearch(query) {
     ? '<p class="catalog-search-count">' + matches.length + ' matching products</p>' + matches.slice(0,40).map(match =>
       '<button class="catalog-search-result" type="button" data-search-category="' + escapeHTML(match.category.id) + '" data-search-subcategory="' + escapeHTML(match.sub.id) + '"><span><strong>' + escapeHTML(match.product.name) + '</strong><small>' + escapeHTML(match.sub.name) + ' · ' + escapeHTML(match.category.name) + '</small></span><span class="catalog-search-price">' + catalogPrice(match.product) + '</span></button>'
     ).join("")
-    : '<p class="catalog-search-empty">No products found. Try another name or category.</p>';
+    : '<div class="catalog-search-empty"><strong>No results for &ldquo;' + escapeHTML(query.trim()) + '&rdquo;.</strong><p>Try searching for something else, or browse our categories.</p><button class="catalog-search-clear" type="button" data-clear-catalog-search>Clear search</button></div>';
 }
 function addCatalogProduct(productId) {
   if (!dropCatalogData) return;
@@ -812,6 +812,8 @@ function init() {
 
   $("#catalog-search-input").addEventListener("input", event => renderCatalogSearch(event.target.value));
   document.addEventListener("click", event => {
+    const clearSearch = event.target.closest("[data-clear-catalog-search]");
+    if (clearSearch) { $("#catalog-search-input").value = ""; renderCatalogSearch(""); $("#catalog-search-input").focus(); return; }
     const addButton = event.target.closest("[data-add-product]");
     if (addButton) {
       addCatalogProduct(addButton.dataset.addProduct);
