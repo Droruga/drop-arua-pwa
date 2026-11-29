@@ -617,6 +617,7 @@ function addRestaurantProduct(id,card){
 function renderRestaurantCart(){
   const count=restaurantCart.reduce((sum,line)=>sum+line.quantity,0),total=restaurantCartTotals();
   $("#restaurant-sticky-cart").hidden=count===0;
+  const homeCart=$("#food-home-cart");if(homeCart){homeCart.hidden=count===0;$("#food-home-cart-count").textContent=count+" item"+(count===1?"":"s");$("#food-home-cart-total").textContent=restaurantMoney(total);}
   $("#restaurant-cart-count").textContent=count+" item"+(count===1?"":"s");
   $("#restaurant-cart-total").textContent=restaurantMoney(total);
   const lines=$("#restaurant-cart-lines");
@@ -660,6 +661,7 @@ function setupRestaurantEvents(){
   $("#restaurant-checkout-form").addEventListener("submit",submitRestaurantOrder);
   $("#restaurant-search").addEventListener("input",event=>renderRestaurantMenu(event.target.value));
   $("#food-picks-see-menu")?.addEventListener("click",openRestaurant);
+  $("#food-home-cart")?.addEventListener("click",()=>{openRestaurant();showRestaurantScreen("cart");});
   $("#food-shortcuts-title")?.closest(".food-shortcuts")?.addEventListener("click",event=>{const b=event.target.closest("[data-food-category]");if(!b)return;openRestaurant();window.setTimeout(()=>$("#restaurant-"+b.dataset.foodCategory)?.scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"}),100);});
   $("#restaurant-category-nav").addEventListener("click",event=>{
     const chip=event.target.closest("[data-restaurant-category]");if(!chip)return;
