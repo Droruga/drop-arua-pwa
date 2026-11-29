@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#FAFAFA">
-  <meta name="description" content="Shop 200+ everyday products in Mbarara. Browse, order and confirm delivery with Drop on WhatsApp.">
+  <meta name="description" content="Discover local restaurant menus and everyday essentials in Mbarara. Order with Drop on WhatsApp.">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -14,7 +14,7 @@
   
   <link rel="apple-touch-icon" href="/icons/drop-icon.svg">
   <link rel="stylesheet" href="/styles.css">
-  <title>Drop — Mbarara Shopping & Delivery</title>
+  <title>Drop — Food & Everyday Delivery in Mbarara</title>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -126,6 +126,14 @@
 <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 8.8c0 5.3-8.8 11-8.8 11s-8.8-5.7-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></symbol>
 <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l-1 13H5L4 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/></symbol>
+<symbol id="i-pizza" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 20.5 3l-4.4 17.5L3 7.5Z"/><path d="m3 7.5 13.1 13M10 9.5l1.3 1.3M14 7.7l1.3 1.3"/></symbol>
+<symbol id="i-burger" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 7 0 0 1 18 0H3ZM3 13h18M4 16h16M5 19h14"/></symbol>
+<symbol id="i-chicken" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.2 8.1c2.7-2.7 7.7-2.4 10.2.1s2.8 6.4.2 9-6.6 2.3-9.1-.2-4-6.2-1.3-8.9Z"/><path d="m6.9 17.1-2.4 2.4M4.5 17.1l2.4 2.4"/></symbol>
+<symbol id="i-rolex" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5c4-2 10-2 14 0l-2 14c-3 2-7 2-10 0L5 5Z"/><path d="M7 9c3 2 7 2 10 0M8 13c3 2 5 2 8 0"/></symbol>
+<symbol id="i-fries" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 2 13h10l2-13H5ZM7 8l1-5M11 8V2M15 8l1-5M19 8l1-3"/></symbol>
+<symbol id="i-coffee" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h14v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4V9ZM18 11h1a2 2 0 0 1 0 4h-1M8 5c-1-1 1-2 0-3M13 5c-1-1 1-2 0-3"/></symbol>
+<symbol id="i-samosa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 18 7-14 9 14H4Z"/><path d="m11 4 1 14M7 13h10"/></symbol>
+<symbol id="i-local-food" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18a9 9 0 0 1-18 0ZM12 3v3M7 5l2 2M17 5l-2 2"/></symbol>
   </svg>
 
   <div class="app-shell" hidden>
@@ -156,31 +164,20 @@
           <ol class="install-steps" id="install-steps" hidden></ol>
         </section>
 
-        <section class="catalog-intro" aria-labelledby="catalog-heading">
-<p class="section-kicker"><span class="hero-live-dot"></span> Mbarara · Uganda</p><h1 id="catalog-heading">Everyday essentials,<br><em>delivered.</em></h1>
-<p>Shop local favourites, everyday essentials and more. We’ll confirm your delivery on WhatsApp.</p>
-<div class="catalog-search-wrap"><label class="catalog-search" for="catalog-search-input"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="catalog-search-input" type="search" placeholder="Search products, restaurants, and more..." autocomplete="off"></label><div class="catalog-search-results" id="catalog-search-results" hidden></div></div>
-</section>
-<section class="promo-section" aria-label="Explore Drop">
-  <div class="promo-track">
-    <article class="promo-card promo-card--market">
-      <div class="promo-copy"><span class="promo-eyebrow">YOUR DAILY MARKET</span><h2>Good food.<br>Closer to home.</h2><p>Groceries and fresh essentials</p></div>
-      <span class="promo-art promo-art--market" aria-hidden="true"><svg viewBox="0 0 160 160"><circle cx="84" cy="80" r="68" fill="#DCEFE0"/><path d="M43 77h82l-9 53H52L43 77Z" fill="#fff"/><path d="M82 77C59 53 65 27 82 14c19 21 19 43 0 63Z" fill="#3E9665"/><path d="M80 76C51 70 39 51 42 32c25 4 39 19 38 44Z" fill="#8FCB91"/><path d="M84 76c24-29 48-27 59-13-12 22-32 28-59 13Z" fill="#B1D98F"/><path d="M55 92h58" stroke="#E9F5EB" stroke-width="5" stroke-linecap="round"/></svg></span>
-      <span class="promo-index">01 / 03</span>
-    </article>
-    <article class="promo-card promo-card--calabash">
-      <div class="promo-copy"><span class="promo-eyebrow">ON THE MENU</span><h2>A little taste<br>of Calabash.</h2><p>Pizza, grills, coffee and more</p></div>
-      <span class="promo-art promo-art--food" aria-hidden="true"><svg viewBox="0 0 160 160"><circle cx="82" cy="80" r="68" fill="#F4D8C7"/><circle cx="82" cy="80" r="49" fill="#fff"/><circle cx="82" cy="80" r="39" fill="#E9A94F"/><circle cx="82" cy="80" r="31" fill="#D96E43"/><path d="M62 59c11 8 20 8 29 0M63 94c12-8 24-8 38 1" fill="none" stroke="#F6D79A" stroke-width="5" stroke-linecap="round"/><g fill="#65935C"><circle cx="75" cy="69" r="4"/><circle cx="99" cy="82" r="4"/><circle cx="73" cy="91" r="3"/></g></svg></span>
-      <span class="promo-index">02 / 03</span>
-    </article>
-    <article class="promo-card promo-card--essentials">
-      <div class="promo-copy"><span class="promo-eyebrow">THE LITTLE THINGS</span><h2>Need it today?<br>Leave it to Drop.</h2><p>Everyday errands, made easier</p></div>
-      <span class="promo-art promo-art--drop" aria-hidden="true"><svg viewBox="0 0 160 160"><circle cx="82" cy="80" r="68" fill="#F2DDE0"/><path d="M42 64h76l-8 67H50l-8-67Z" fill="#fff"/><path d="M58 64c0-18 9-29 22-29s22 11 22 29" fill="none" stroke="#E0242C" stroke-width="8" stroke-linecap="round"/><path d="M82 83v29M67.5 97.5h29" stroke="#E0242C" stroke-width="9" stroke-linecap="round"/></svg></span>
-      <span class="promo-index">03 / 03</span>
-    </article>
-  </div>
-  <div class="promo-hint"><span></span> SWIPE TO EXPLORE</div>
-</section>
+        <section class="catalog-intro food-first-intro" aria-labelledby="catalog-heading"><p class="section-kicker">GOOD FOOD, RIGHT AROUND YOU</p><h1 id="catalog-heading">What sounds<br><em>good today?</em></h1><p>Discover local kitchens, order your favourites and get them delivered. We’ll confirm the details on WhatsApp.</p><div class="catalog-search-wrap"><label class="catalog-search" for="catalog-search-input"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="catalog-search-input" type="search" placeholder="Search dishes, restaurants, and more..." autocomplete="off"></label><div class="catalog-search-results" id="catalog-search-results" hidden></div></div></section>
+<section class="food-hero-banner" aria-label="Food delivery"><div class="food-hero-copy"><span class="food-banner-kicker">LOCAL FLAVOUR, DELIVERED</span><h2>Your next favourite<br>is just a few taps away.</h2><p>Explore Mbarara's restaurant menus on Drop.</p></div><div class="food-hero-art" aria-hidden="true"><svg class="icon"><use href="#i-pizza"/></svg><svg class="icon"><use href="#i-burger"/></svg><svg class="icon"><use href="#i-rolex"/></svg></div></section>
+<section class="food-shortcuts" aria-labelledby="food-shortcuts-title"><div class="food-section-heading"><div><p class="section-kicker">FIND YOUR CRAVING</p><h2 id="food-shortcuts-title">Browse by food</h2></div><span>Explore menus</span></div><div class="food-shortcut-grid">
+<button class="food-shortcut food-shortcut--pizza" data-food-category="cal_pizza"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-pizza"/></svg></span><strong>Pizza</strong></button>
+<button class="food-shortcut food-shortcut--burger" data-food-category="cal_burgers_pasta"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-burger"/></svg></span><strong>Burgers</strong></button>
+<button class="food-shortcut food-shortcut--rolex" data-food-category="cal_rolex_veg"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-rolex"/></svg></span><strong>Rolex</strong></button>
+<button class="food-shortcut food-shortcut--chicken" data-food-category="cal_main_chicken"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-chicken"/></svg></span><strong>Chicken</strong></button>
+<button class="food-shortcut food-shortcut--local" data-food-category="cal_main_meat_fish"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-local-food"/></svg></span><strong>Local plates</strong></button>
+<button class="food-shortcut food-shortcut--snacks" data-food-category="cal_starters"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-samosa"/></svg></span><strong>Small bites</strong></button>
+<button class="food-shortcut food-shortcut--drinks" data-food-category="cal_drinks_cold"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-coffee"/></svg></span><strong>Drinks</strong></button>
+<button class="food-shortcut food-shortcut--breakfast" data-food-category="cal_breakfast"><span class="food-shortcut-icon"><svg class="icon"><use href="#i-fries"/></svg></span><strong>Breakfast</strong></button></div></section>
+<section class="food-picks-section" aria-labelledby="food-picks-title"><div class="food-section-heading"><div><p class="section-kicker">A FEW GOOD IDEAS</p><h2 id="food-picks-title">Popular picks</h2></div><button type="button" class="food-text-link" id="food-picks-see-menu">See full menu <svg class="icon"><use href="#i-arrow-right"/></svg></button></div><div class="food-picks-list" id="food-picks-list"><p class="food-loading">Loading restaurant menu…</p></div></section>
+<section class="restaurant-discovery food-restaurant-discovery" aria-labelledby="restaurant-discovery-title"><div class="restaurant-discovery-head"><p class="section-kicker">LOCAL RESTAURANTS</p><h2 id="restaurant-discovery-title">Good food starts <em>nearby.</em></h2><p>Discover restaurants serving Mbarara.</p></div><div id="restaurant-partner-list"><button class="restaurant-partner-card" id="open-calabash" type="button"><span class="restaurant-card-art"><svg class="icon"><use href="#i-utensils"/></svg><span class="restaurant-card-stamp">RESTAURANT</span></span><span class="restaurant-card-copy"><strong>Calabash Cafe</strong><small><svg class="icon"><use href="#i-pin"/></svg> Buremba Road, Mbarara</small><span>Breakfast · Pizza · Grill · Drinks</span><b>Explore menu <svg class="icon"><use href="#i-arrow-right"/></svg></b></span><svg class="restaurant-card-chevron icon"><use href="#i-chevron-right"/></svg></button></div></section>
+<section class="everyday-section" aria-labelledby="category-heading"><div class="food-section-heading"><div><p class="section-kicker">MORE FROM DROP</p><h2 id="category-heading">And everything else.</h2><p>Everyday essentials, when you need them.</p></div></div>
 <section class="category-section" aria-labelledby="category-heading"><div class="section-head"><div><p class="section-kicker">SHOP BY CATEGORY</p><h2 class="section-title" id="category-heading">What are you looking for?</h2></div></div>
 <div class="category-grid" id="category-grid">
 <button class="category-card category-card--groceries" type="button" data-category="groceries"><span class="category-icon"><svg class="icon"><use href="#i-basket"/></svg></span><span class="category-name">Groceries</span><span class="category-meta">Fresh & everyday food</span><svg class="category-arrow icon"><use href="#i-chevron-right"/></svg></button>
@@ -191,6 +188,7 @@
 <button class="category-card category-card--health" type="button" data-category="health"><span class="category-icon"><svg class="icon"><use href="#i-heart"/></svg></span><span class="category-name">Health</span><span class="category-meta">Health & personal care</span><svg class="category-arrow icon"><use href="#i-chevron-right"/></svg></button>
 <button class="category-card category-card--retail" type="button" data-category="retail"><span class="category-icon"><svg class="icon"><use href="#i-bag"/></svg></span><span class="category-name">Retail</span><span class="category-meta">Everyday goods & accessories</span><svg class="category-arrow icon"><use href="#i-chevron-right"/></svg></button>
 </div></section>
+</section>
 <section class="catalog-promise"><span class="catalog-promise-icon"><svg class="icon"><use href="#i-whatsapp"/></svg></span><div><strong>Clear prices. Human confirmation.</strong><p>Prices are estimates. We confirm availability, final prices and delivery fees with you on WhatsApp before dispatch.</p></div></section>
 <p class="catalog-version" id="catalog-version" aria-label="Catalog version">Catalogue updated 26 Nov 2026</p>
         <section class="restaurant-discovery" aria-labelledby="restaurant-discovery-title">
