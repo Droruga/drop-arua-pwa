@@ -2581,3 +2581,154 @@ html,body{background:var(--bg-app);color:var(--text-main)}
 @media(max-width:360px){.food-shortcut-grid{gap:11px 5px}.food-shortcut-icon{width:58px;height:58px;border-radius:19px}.food-shortcut strong{font-size:9px}.food-hero-copy{max-width:78%}.food-hero-art{right:-22px}}
 
 .food-home-cart{position:fixed;right:16px;bottom:max(16px,env(safe-area-inset-bottom));left:16px;z-index:35;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px;padding:10px 18px;border:0;border-radius:999px;background:#e0242c;color:#fff;box-shadow:0 10px 28px rgba(224,36,44,.28);text-align:left}.food-home-cart[hidden]{display:none}.food-home-cart>span{display:grid;gap:3px}.food-home-cart strong{font-size:12px}.food-home-cart small{font-size:10px;color:#ffe4e2}.food-home-cart>b{display:flex;align-items:center;gap:6px;font-size:11px;white-space:nowrap}.food-home-cart .icon{width:15px;height:15px}
+
+
+/* ==========================================================================
+   Drop experience polish — shared restaurant, cart, checkout and history UI
+   ========================================================================== */
+.payment-promise{display:grid;gap:16px;margin:0 0 30px;padding:20px;border:1px solid #f1dfd9;border-radius:22px;background:linear-gradient(135deg,#fff 0%,#fff8f5 100%);box-shadow:0 6px 22px rgba(40,25,20,.045)}
+.payment-promise-copy{display:flex;align-items:flex-start;gap:13px}
+.payment-promise-icon{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:14px;background:#fff0e9;color:#c34d36}
+.payment-promise-icon .icon{width:22px;height:22px}
+.payment-promise-kicker{margin:0 0 4px;color:#a34c36;font-size:10px;font-weight:850;letter-spacing:.13em}
+.payment-promise h2{margin:0;color:#201b19;font-size:18px;font-weight:850;letter-spacing:-.04em;line-height:1.2}
+.payment-promise-copy>div>p:last-child{margin:6px 0 0;color:#716a66;font-size:12px;line-height:1.55}
+.payment-methods{display:flex;flex-wrap:wrap;gap:7px}
+.payment-method{display:inline-flex;align-items:center;gap:4px;min-height:31px;padding:0 10px;border:1px solid #ece8e5;border-radius:999px;background:#fff;color:#45403c;font-size:10px;font-weight:650;white-space:nowrap}
+.payment-method b{font-weight:850}
+.payment-method--mtn{border-color:#f1df9d;background:#fff9df;color:#5c4a08}
+.payment-method--airtel{border-color:#f1d1d1;background:#fff2f2;color:#a52a32}
+.payment-method--cash{background:#f7f7f5}
+.payment-reassurance{padding:11px 13px;border:1px solid #e9e4df;border-radius:12px;background:#faf9f7;color:#615a55!important;font-size:11px!important;line-height:1.55}
+.payment-reassurance strong{color:#29231f}
+.restaurant-page-head{padding-top:8px}
+.restaurant-hero{padding:14px 0 17px}
+.restaurant-hero-icon{width:52px;height:52px;border-radius:17px}
+.restaurant-hero .page-title{font-size:clamp(29px,7vw,36px);letter-spacing:-.055em}
+.restaurant-menu-tools{margin:4px 0 12px}
+.restaurant-menu-tools .catalog-search{min-height:52px}
+.restaurant-category-nav{top:0;z-index:32;padding-top:12px;padding-bottom:12px;background:rgba(250,250,250,.98);box-shadow:0 5px 14px rgba(25,20,18,.055);backdrop-filter:blur(12px)}
+.restaurant-category-chip{min-height:40px;padding:0 15px;font-size:11px;font-weight:750;transition:background .16s ease,border-color .16s ease,color .16s ease}
+.restaurant-menu-category{scroll-margin-top:84px;margin:26px 0 30px}
+.restaurant-menu-category-head{margin-bottom:13px}
+.restaurant-menu-category-head h2{font-size:19px;letter-spacing:-.04em}
+.restaurant-menu-category-head span{font-size:11px}
+.restaurant-product-list{border:0;border-radius:19px;box-shadow:0 5px 20px rgba(30,24,20,.045)}
+.restaurant-product{align-items:center;gap:14px;padding:17px 15px;border-color:#f0eeec}
+.restaurant-product-copy h3{font-size:14px;line-height:1.35;letter-spacing:-.02em}
+.restaurant-product-copy p{margin-top:5px;font-size:11px;line-height:1.55}
+.restaurant-product-copy>strong{margin-top:7px;font-size:13px;font-variant-numeric:tabular-nums}
+.restaurant-product-action{gap:8px;max-width:148px}
+.restaurant-option{gap:5px;font-size:10px}
+.restaurant-option select{max-width:148px;min-height:36px;padding:6px 9px;border-radius:10px;font-size:10px}
+.restaurant-product-action .catalog-add-button{min-width:72px;min-height:40px;padding:8px 14px;font-size:12px}
+.restaurant-sticky-cart{bottom:max(16px,env(safe-area-inset-bottom));padding:12px 14px 12px 17px;border:1px solid rgba(224,36,44,.12);border-radius:999px;background:#e0242c;box-shadow:0 10px 28px rgba(224,36,44,.28);color:#fff}
+.restaurant-sticky-cart strong,.restaurant-sticky-cart small{color:#fff}
+.restaurant-sticky-cart small{opacity:.86}
+.restaurant-sticky-cart .primary-button{min-height:44px;border:0;background:#fff;color:#b91c1c}
+.restaurant-cart-actions{gap:11px;margin-top:20px}
+.restaurant-cart-actions button{min-height:52px;border-radius:999px}
+.restaurant-view .checkout-form{gap:0;margin-top:16px}
+.restaurant-view .checkout-section{gap:11px;padding:19px 0}
+.restaurant-view .checkout-section legend{font-size:15px}
+.restaurant-view .checkout-section .text-input{min-height:50px;border-radius:14px;font-size:14px}
+.restaurant-view .checkout-choice span{min-height:52px;border-radius:14px;font-size:13px}
+.restaurant-view .checkout-estimate{margin:20px 0;padding:18px;border-radius:18px}
+.restaurant-view .checkout-estimate>div,.restaurant-view .checkout-estimate strong{font-size:13px}
+.restaurant-view .checkout-submit{min-height:54px;border-radius:999px;font-size:13px}
+.restaurant-view .checkout-footnote{font-size:11px;line-height:1.6}
+.view-category .page-head{padding-top:10px}
+.view-category .page-title,.view-orders .page-title,.view-cart .page-title,.view-checkout .page-title{font-size:clamp(29px,7vw,36px);letter-spacing:-.055em}
+.view-category .page-sub,.view-orders .page-sub,.view-cart .page-sub,.view-checkout .page-sub{max-width:42ch;font-size:13px;line-height:1.6}
+.catalog-subcategory{margin:26px 0 30px}
+.catalog-subcategory-heading h2{font-size:21px;letter-spacing:-.04em}
+.catalog-product-list{border-radius:19px;box-shadow:0 5px 20px rgba(30,24,20,.045)}
+.catalog-product{gap:14px;padding:17px 15px}
+.catalog-product h3{font-size:14px;line-height:1.4;letter-spacing:-.015em}
+.catalog-product-unit{font-size:12px;line-height:1.5}
+.catalog-product-price{font-size:13px;letter-spacing:0}
+.catalog-add-button{min-height:40px;min-width:68px;padding:8px 13px;font-size:12px}
+.cart-line-list{overflow:hidden;border:0;border-radius:19px;background:#fff;box-shadow:0 5px 20px rgba(30,24,20,.045)}
+.cart-line{padding:18px 16px;border-color:#f0eeec}
+.cart-line-copy h2{font-size:15px;line-height:1.4}
+.cart-line-copy>p{font-size:12px;line-height:1.5}
+.cart-line-total{font-size:14px}
+.quantity-control{min-height:42px;border-radius:999px}
+.quantity-control button{width:40px;height:40px;border-radius:50%}
+.cart-summary{margin-top:16px;padding:19px;border-radius:19px;background:#fff;box-shadow:0 5px 20px rgba(30,24,20,.04)}
+.cart-summary>div{font-size:13px}
+.cart-summary>div strong{font-size:13px}
+.cart-summary .cart-grand-total{padding-top:13px;border-top:1px solid #eee}
+.cart-footer-actions{gap:11px;margin:17px 0 34px}
+.cart-footer-actions button{min-height:52px;border-radius:999px}
+.checkout-form{gap:0;margin-top:16px}
+.checkout-section{gap:11px;padding:20px 0}
+.checkout-section legend{font-size:15px}
+.checkout-label{margin-top:7px;font-size:12px}
+.checkout-section .text-input{min-height:50px;border-radius:14px;font-size:14px}
+.checkout-choice-grid{gap:10px}
+.checkout-choice span{min-height:52px;padding:12px 14px;border-radius:14px;font-size:13px}
+.checkout-estimate{margin:20px 0;padding:19px;border-radius:19px}
+.checkout-estimate>div,.checkout-estimate strong{font-size:13px}
+.checkout-estimate p,.checkout-hint,.checkout-footnote{font-size:11px;line-height:1.6}
+.checkout-submit{min-height:54px;border-radius:999px;font-size:13px}
+.checkout-saved{padding:26px 20px;border-radius:22px}
+.checkout-saved h2{font-size:21px}
+.checkout-saved p{font-size:13px}
+.history-order{margin-bottom:13px;border:0;border-radius:19px;box-shadow:0 5px 20px rgba(30,24,20,.055)}
+.history-order-summary{min-height:88px;padding:17px}
+.history-order-main .order-ref{font-size:13px}
+.history-order-main .order-date{font-size:11px}
+.history-order-type{color:#a34c36;font-size:9px;font-weight:850;letter-spacing:.09em}
+.history-order-items{font-size:12px;line-height:1.5}
+.history-order-total{font-size:12px}
+.history-expand-label{font-size:10px}
+.history-order-details{padding:0 17px 18px;font-size:12px}
+.history-item-list li{gap:12px;padding:10px 0}
+.history-item-list li span,.history-item-list li strong{font-size:11px;line-height:1.5}
+.history-detail-grid{gap:14px;margin:17px 0 5px}
+.history-detail-grid dt{font-size:10px}
+.history-detail-grid dd{font-size:12px;line-height:1.5}
+.empty-state{max-width:440px;margin:28px auto;padding:26px 20px;border-radius:22px;background:#fff;box-shadow:0 6px 24px rgba(30,24,20,.045);text-align:center}
+.empty-title{font-size:20px;letter-spacing:-.035em}
+.empty-text{max-width:32ch;margin:8px auto 17px;font-size:13px;line-height:1.6}
+.empty-state .primary-button{min-height:50px;border-radius:999px}
+.catalog-empty-subcategory{padding:22px 16px;border-radius:16px;background:#fff;color:#6e6762;font-size:13px;line-height:1.6}
+button,.checkout-choice span,.restaurant-category-chip,.catalog-add-button{ -webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid rgba(224,36,44,.25);outline-offset:3px}
+@media(max-width:430px){
+ .payment-promise{margin-bottom:26px;padding:17px;border-radius:19px}
+ .payment-promise h2{font-size:17px}
+ .payment-methods{gap:6px}
+ .payment-method{min-height:30px;padding:0 8px;font-size:9px}
+ .restaurant-product{align-items:flex-start;gap:10px;padding:15px 12px}
+ .restaurant-product-copy{flex:1 1 0}
+ .restaurant-product-action{max-width:122px}
+ .restaurant-option select{max-width:122px;font-size:9px}
+ .restaurant-product-action .catalog-add-button{min-width:62px;min-height:39px;padding:7px 11px}
+ .catalog-product{gap:10px;padding:15px 12px}
+ .catalog-product-main{min-width:0}
+ .catalog-product h3{font-size:14px;overflow-wrap:anywhere}
+ .catalog-product-price{white-space:nowrap;font-size:12px}
+ .catalog-add-button{min-width:60px}
+ .cart-line{gap:12px;padding:16px 12px}
+ .cart-line-actions{gap:7px}
+ .cart-summary{padding:16px}
+ .history-order-summary{gap:10px;padding:15px 13px}
+ .history-order-total{max-width:42%;overflow-wrap:anywhere}
+ .history-detail-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:360px){
+ .payment-methods{gap:5px}
+ .payment-method{font-size:8px}
+ .restaurant-product{gap:8px;padding:13px 10px}
+ .restaurant-product-action{max-width:108px}
+ .restaurant-option select{max-width:108px}
+ .restaurant-product-copy h3{font-size:13px}
+ .restaurant-product-copy p{font-size:10px}
+ .restaurant-product-action .catalog-add-button{min-width:56px;padding-inline:9px}
+ .history-detail-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+ .restaurant-category-chip,.catalog-add-button{transition:none}
+}
