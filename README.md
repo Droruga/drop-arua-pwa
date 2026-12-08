@@ -69,7 +69,7 @@ Do not open `index.html` with `file://`: service workers, install prompts and ge
 - Publish the repository root (`.`); no build command is required.
 - Test the deployed HTTPS URL on Android Chrome and iOS Safari.
 - Bump `CACHE_VERSION` in `sw.js` whenever a shipped asset changes.
-- The service worker uses network-first for navigations and application-shell assets, with cached fallbacks for offline use. Cache version: `v13`.
+- The service worker uses network-first for navigations and application-shell assets, with cached fallbacks for offline use. Cache version: `v21`.
 - The shell cache includes the catalogue data, JavaScript modules, styles, fonts, SVG artwork and all launcher icon variants.
 - The install help is user-initiated from the download icon in the header; it does not automatically cover the catalogue on iOS.
 
