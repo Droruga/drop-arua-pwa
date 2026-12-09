@@ -687,7 +687,7 @@ function setupRestaurantEvents(){
   $("#food-shortcuts-title")?.closest(".food-shortcuts")?.addEventListener("click",event=>{const b=event.target.closest("[data-food-category]");if(!b)return;openRestaurant();window.setTimeout(()=>$("#restaurant-"+b.dataset.foodCategory)?.scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"}),100);});
   $("#restaurant-category-nav").addEventListener("click",event=>{
     const chip=event.target.closest("[data-restaurant-category]");if(!chip)return;
-    $("#restaurant-category-nav .restaurant-category-chip").forEach(item=>item.classList.toggle("is-active",item===chip));
+    $(".restaurant-category-chip").forEach(item=>item.classList.toggle("is-active",item===chip));
     const target=$("#restaurant-"+chip.dataset.restaurantCategory);if(target)target.scrollIntoView({behavior:reduceMotion?"auto":"smooth",block:"start"});
   });
   $("#restaurant-menu-list").addEventListener("click",event=>{
